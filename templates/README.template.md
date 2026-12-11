@@ -2,7 +2,7 @@
 
 **Systems & Quantitative Engineer** · 18 years shipping production code
 
-Building high-performance Rust+PyO3 systems for finance, swarm autonomy, enterprise automation, and developer tools.
+I build financial-reporting software and local-first AI infrastructure with Python, SQL, SQLite, Rust and PyO3. At Kreston BulMar, I build Mapping Studio and Reports Generator (990+ end-to-end tests), and deployed Kreston Toolkit for the Audit department with four confirmed installations. My independent open-source work includes sqlite-memory-mcp and Rust/PyO3 libraries for quantitative computing.
 
 $contact_line
 
