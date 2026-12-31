@@ -5,7 +5,7 @@ The current automatic source is Dev.to because it exposes a stable public API.
 LinkedIn and Medium can be added later through a small manual manifest when their links need to be pinned.
 
 Source: https://dev.to/ruslan_manov
-Last generated: 2026-12-30 06:18 UTC
+Last generated: 2026-12-31 06:18 UTC
 
 ## Start Here
 
@@ -63,7 +63,7 @@ Last generated: 2026-12-30 06:18 UTC
 | 2026-12-04 | [The Same Numbers, a Different World](https://dev.to/ruslan_manov/the-same-numbers-a-different-world-12d6) | field note | 0 reactions / 0 comments | analytics, data, productivity |
 | 2026-12-04 | [The Reminder That Should Have Stopped](https://dev.to/ruslan_manov/the-reminder-that-should-have-stopped-2269) | field note | 0 reactions / 0 comments | agents, ai, architecture, systemdesign |
 | 2026-12-04 | [When Neither Partner Needs a Master](https://dev.to/ruslan_manov/when-neither-partner-needs-a-master-36bh) | field note | 0 reactions / 0 comments | agents, ai |
-| 2026-12-04 | [The Second Mind in the Room](https://dev.to/ruslan_manov/the-second-mind-in-the-room-4dd5) | field note | 5 reactions / 2 comments | agents, ai, softwaredevelopment |
+| 2026-12-04 | [The Second Mind in the Room](https://dev.to/ruslan_manov/the-second-mind-in-the-room-4dd5) | field note | 5 reactions / 3 comments | agents, ai, softwaredevelopment |
 | 2026-11-14 | [Humans: your eyes can miss it.](https://dev.to/ruslan_manov/humans-your-eyes-can-miss-it-p3f) | field note | 0 reactions / 0 comments | aisecurity, promptinjection, agenticai, ai |
 | 2026-08-24 | [How SmartKey Keeps Two Alphabets Alive Until Context Decides](https://dev.to/ruslan_manov/how-smartkey-keeps-two-alphabets-alive-until-context-decides-461k) | field note | 0 reactions / 0 comments | rust, linux, programming, opensource |
 | 2026-02-09 | [I Turned a Webcam Into an Ambient Light Sensor](https://dev.to/ruslan_manov/i-turned-a-webcam-into-an-ambient-light-sensor-265l) | field note | 0 reactions / 0 comments | rust, python, linux, opensource |
